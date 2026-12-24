@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jim-Ann Farms | Broilers, Turkeys, Noilers, Fish & Day-Old Chicks</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="logo.png" alt="Jim-Ann Farms logo" width="68"></a>
+  <nav><a href="#walk">Our farm</a><a href="#prices">Prices</a><a class="btn" href="booking.html">Book now</a></nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>Fresh from our farm to your table</h1>
+    <p>We raise broilers, turkeys, noilers and fresh fish, and we sell day-old chicks. We use organic remedies and organic watering care for healthy, natural farming.</p>
+    <a class="btn" href="booking.html">Book your birds</a>
+    <a class="btn light" data-wa="Hello Jim-Ann Farms, I have a question.">Chat on WhatsApp</a>
+  </div>
+  <div class="photo">
+    <img src="farm.jpg" alt="Chickens, a turkey and fresh fish on green grass">
+    <span class="sticker">Naturally raised!</span>
+  </div>
+</section>
+
+<section id="flyer" class="flyer">
+  <h2>Our farm flyer</h2>
+  <a href="flyer.jpg"><img src="flyer.jpg" alt="Jim-Ann Farms flyer: broilers, turkeys, noilers, fresh fish and fowl droppings for organic manure. WhatsApp 0813 022 1815"></a>
+</section>
+
+<section id="walk" class="band">
+  <h2>Take a walk through our pen</h2>
+  <p>This is a real video from the farm. Press play and meet the birds.</p>
+  <video src="walk.mp4" poster="poster.jpg" controls muted loop playsinline preload="none"></video>
+</section>
+
+<section id="prices">
+  <h2>What we sell</h2>
+  <ul id="priceList"></ul>
+</section>
+
+<section class="ads">
+  <div class="ad">
+    <strong>GreatPraise Designs</strong>
+    <span>Creating Creators, One Skill at a Time</span>
+    <a class="btn light" href="https://wa.me/2347016455624" target="_blank" rel="noopener">Message GreatPraise</a>
+  </div>
+  <div class="ad empty">
+    <strong>Your advert here</strong>
+    <span>Feed, drugs, equipment and other farm businesses are welcome.</span>
+    <a class="btn" data-wa="Hello, I want to advertise on the Jim-Ann Farms website.">Ask about adverts</a>
+  </div>
+</section>
+
+<footer>
+  <img src="logo.png" alt="Jim-Ann Farms logo" width="110" class="footlogo">
+  <p>Visit us today and taste the freshness.</p>
+  <p>WhatsApp: 0813 022 1815 &nbsp; Facebook: Jim-Ann Farms</p>
+  <p>Website by GreatPraise Designs</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

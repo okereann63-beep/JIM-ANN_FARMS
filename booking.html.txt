@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book | Jim-Ann Farms: Broilers, Turkeys, Noilers, Fish & Day-Old Chicks</title>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@700;800&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="index.html"><img src="logo.png" alt="Jim-Ann Farms logo" width="68"></a>
+  <nav><a href="index.html#walk">Our farm</a><a href="index.html#prices">Prices</a><a class="btn" href="booking.html">Book now</a></nav>
+</header>
+
+<main class="booking">
+  <h1>Book from the farm</h1>
+  <p>Fill this in, then press send in WhatsApp. We will reply to confirm price and pickup.</p>
+  <form id="bookForm">
+    <label>Your name<input name="name" required></label>
+    <label>Phone number<input name="phone" type="tel" required></label>
+    <label>What do you want?<select name="item" id="itemSelect" required></select></label>
+    <label>Quantity<input name="qty" type="number" min="1" value="1" required></label>
+    <label>Date needed<input name="date" type="date" required></label>
+    <label>Pickup or delivery<select name="how"><option>Pickup at farm</option><option>Delivery (ask if available)</option></select></label>
+    <label>Extra message<textarea name="note" rows="3"></textarea></label>
+    <p id="total" aria-live="polite"></p>
+    <button class="btn">Send booking on WhatsApp</button>
+  </form>
+</main>
+<footer>
+  <img src="logo.png" alt="Jim-Ann Farms logo" width="110" class="footlogo">
+  <p>Visit us today and taste the freshness.</p>
+  <p>WhatsApp: 0813 022 1815 &nbsp; Facebook: Jim-Ann Farms</p>
+  <p>Website by GreatPraise Designs</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
