@@ -9,34 +9,52 @@
 <body>
 <header>
 <a href="index.html"><img src="logo.png" alt="Jim-Ann Farms logo" width="90"></a>
-<nav><a href="index.html">Home</a><a href="offer.html">What we offer</a><a href="walk.html">Our pen</a><a href="booking.html" class="on">Book now</a></nav>
+<nav><a href="index.html">Home</a><a href="offer.html">What we offer</a><a href="walk.html">Our pen</a><a class="on" href="booking.html">Book now</a></nav>
 </header>
 <main>
 <h1>Book from the farm</h1>
 <p>Fill this in, then press send in WhatsApp.</p>
 <form id="bookForm">
-<label>Your name<input name="name" required></label>
-<label>Phone number<input name="phone" type="tel" required></label>
-<label>What do you want?<select name="item">
+<label>Your name<input id="name" required></label>
+<label>Phone number<input id="phone" type="tel" required></label>
+<label>Item<select id="item">
 <option data-price="15000">Broiler (6 weeks)</option>
 <option data-price="0">Day-old chicks</option>
 <option data-price="0">Noiler</option>
 <option data-price="0">Turkey</option>
 <option data-price="0">Fresh fish</option>
-<option data-price="0">Fowl droppings (manure)</option>
+<option data-price="1000">Fowl droppings (manure), per bag</option>
 </select></label>
-<label>Quantity<input name="qty" type="number" min="1" value="1" required></label>
-<label>Date needed<input name="date" type="date" required></label>
-<label>Extra message<textarea name="note" rows="3"></textarea></label>
-<p id="total"></p>
-<button class="btn">Send booking on WhatsApp</button>
+<label>Quantity<input id="qty" type="number" min="1" value="1" required></label>
+<label>Date needed<input id="date" type="date" required></label>
+<label>Extra message<textarea id="note" rows="3"></textarea></label>
+<button class="btn" type="submit">Send booking on WhatsApp</button>
 </form>
 </main>
 <footer>
-<p>Visit us today and taste the freshness.</p>
 <p>WhatsApp: 0813 022 1815 | Facebook: Jim-Ann Farms</p>
-<p><a href="https://wa.me/2347016455624">Website by GreatPraise Designs. Creating Creators, One Skill at a Time</a></p>
+<p><a href="https://wa.me/2347016455624">Website by GreatPraise Designs</a></p>
 </footer>
-<script src="script.js"></script>
+<script>
+var get = function (id) { return document.getElementById(id); };
+var chosen = new URLSearchParams(location.search).get("item");
+if (get("item").options[chosen]) get("item").selectedIndex = chosen;
+
+get("bookForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+  var item = get("item");
+  var price = Number(item.options[item.selectedIndex].getAttribute("data-price"));
+  var total = price ? "N" + (price * get("qty").value).toLocaleString() : "To be confirmed";
+  var text = "Hello Jim-Ann Farms, I want to book." +
+    "\nName: " + get("name").value +
+    "\nPhone: " + get("phone").value +
+    "\nItem: " + item.value +
+    "\nQuantity: " + get("qty").value +
+    "\nDate needed: " + get("date").value +
+    "\nEstimated total: " + total +
+    "\nNote: " + (get("note").value || "None");
+  location.href = "https://wa.me/2348130221815?text=" + encodeURIComponent(text);
+});
+</script>
 </body>
 </html>
